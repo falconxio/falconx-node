@@ -1,0 +1,9 @@
+.git
+.github
+.gitignore
+.npmignore
+.eslintrc
+CODEOWNERS
+node_modules
+Dockerfile
+.dockerignore
